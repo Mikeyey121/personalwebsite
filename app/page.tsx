@@ -54,7 +54,7 @@ export default function Home() {
                 Scripto Transcription
               </h3>
               <p className="text-sm text-gray-600 dark:text-gray-400">
-                I am the founder of Scripto Transcription, a company that transcribes audio and video files. This was invented before Zoom had their own transcription service. It solves the same paint point as Zoom's AI Companion.
+                I am the founder of Scripto Transcription, a company that transcribes audio and video files. This was invented before Zoom had their own transcription service. It solves the same paint point as Zoom&apos;s AI Companion.
               </p>
             </a>
             <a
@@ -67,7 +67,7 @@ export default function Home() {
                 ERD Solutions
               </h3>
               <p className="text-sm text-gray-600 dark:text-gray-400">
-                I was tired of building ERD's using lucid, so I built this quick tool to help me through together ERD's for my school and business projects. Feel free to use it!
+                I was tired of building ERD&apos;s using lucid, so I built this quick tool to help me through together ERD&apos;s for my school and business projects. Feel free to use it!
               </p>
             </a>
           </div>
